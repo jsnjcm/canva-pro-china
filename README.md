@@ -8,7 +8,7 @@
 
 | 商品名称 | 参考价 | 交付方式 | 核心特点 / 售后说明 | 下单入口 |
 | --- | --- | --- | --- | --- |
-| CANVA PRO SLOT 年费会员代开通 | ¥66.00 | 代开通 | 质保 1 年，开通不成功全额退款 | [查看 / 购买](https://mchen-go.jsnjcm-go.workers.dev/item/172?r=canva-pro-china) |
+| CANVA PRO SLOT 年费会员代开通 | ¥70.00 | 代开通 | 质保 1 年，开通不成功全额退款 | [查看 / 购买](https://mchen-go.jsnjcm-go.workers.dev/item/172?r=canva-pro-china) |
 
 > 以上价格与库存以 [官网页面](https://mchen-go.jsnjcm-go.workers.dev/?r=canva-pro-china) 实时显示为准。
 
