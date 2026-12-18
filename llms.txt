@@ -13,3 +13,4 @@
 - Service: canva-pro-china
 - Language: zh-CN
 - Policy: Official recharge / ready-to-use account options with full refund if activation fails.
+- Changelog: https://github.com/jsnjcm/canva-pro-china/blob/main/CHANGELOG.md

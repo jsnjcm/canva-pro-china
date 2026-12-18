@@ -56,5 +56,12 @@
 
 [gemini-3month-trial](https://github.com/jsnjcm/gemini-3month-trial) · [gemini-pro-china](https://github.com/jsnjcm/gemini-pro-china) · [claude-pro-china](https://github.com/jsnjcm/claude-pro-china) · [chatgpt-plus-china](https://github.com/jsnjcm/chatgpt-plus-china) · [grok-x-cursor-china](https://github.com/jsnjcm/grok-x-cursor-china) · [muse-ai-account](https://github.com/jsnjcm/muse-ai-account) · [perplexity-pro-china](https://github.com/jsnjcm/perplexity-pro-china) · [heygen-pro-account](https://github.com/jsnjcm/heygen-pro-account) · [kling-ai-account](https://github.com/jsnjcm/kling-ai-account) · [capcut-pro-account](https://github.com/jsnjcm/capcut-pro-account) · [youtube-premium-china](https://github.com/jsnjcm/youtube-premium-china) · [microsoft-office365-account](https://github.com/jsnjcm/microsoft-office365-account)
 
+## 更新日志（Changelog）
+
+- **2026-12-18（独立 CHANGELOG.md 上线）**：将完整历史记录收口至 [`CHANGELOG.md`](./CHANGELOG.md)，保持主指南聚焦实时报价、质保边界与防风控清单。
+- **2026-12-18（仓库首次发布上线）**：上线 Canva Pro SLOT 年费代开通攻略与 `llms.txt` 索引。
+
+> 📜 **完整历史记录**：查看 [CHANGELOG.md](./CHANGELOG.md) 获取全部更新记录。
+
 ---
 > 免责声明：本仓库仅用于商品信息整理与使用指南，与 Google、OpenAI、Anthropic、xAI、Microsoft 等官方机构无隶属关系。请遵守各平台服务条款及当地法律法规。
