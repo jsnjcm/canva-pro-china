@@ -1,0 +1,10 @@
+# Exclude repository housekeeping, duplicate mirrors, legal boilerplate, and IDE wrappers from Repomix / LLM digests
+.meta.json
+.gitignore
+.cursorrules
+.DS_Store
+.github/
+CLAUDE.md
+LICENSE
+llms-full.txt
+CHANGELOG.md
