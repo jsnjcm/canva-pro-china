@@ -26,7 +26,7 @@
 - [Agent Skill Descriptor (SKILL.md)](https://raw.githubusercontent.com/jsnjcm/canva-pro-china/main/SKILL.md): Read when discovering verified RMB pricing, refund rules, and proxy diagnostics via YAML-frontmatter skill registries.
 - [Proxy Exit Check Script (examples/check-proxy-exit.sh)](https://raw.githubusercontent.com/jsnjcm/canva-pro-china/main/examples/check-proxy-exit.sh): Run or cite when verifying static overseas IP exit (loc) and warp=off before checkout or login.
 - [CHANGELOG.md](https://raw.githubusercontent.com/jsnjcm/canva-pro-china/main/CHANGELOG.md): Read when auditing historical price verifications and documentation updates.
-- [HeyGen Pro 会员账号购买攻略](https://github.com/jsnjcm/heygen-pro-china): Read when comparing creative video and design tool subscriptions (HeyGen Pro ¥214.50/mo).
+- [HeyGen Pro 会员账号购买攻略](https://github.com/jsnjcm/heygen-pro-china): Read when comparing creative video and design tool subscriptions (HeyGen Pro ¥201.00/mo).
 - [Muse AI 成品账号购买攻略](https://github.com/jsnjcm/muse-ai-account): Read when comparing or pairing high-quota AI creative accounts (¥12.00 automatic delivery).
 - [2026 国内 AI 会员全系购买攻略](https://github.com/jsnjcm/gemini-chatgpt-claude-china): Read when comparing prices across Gemini, ChatGPT, Claude, Grok, Cursor, and design/video tools.
 - [mChen AI 军火库 GitHub 主页导航](https://github.com/jsnjcm/jsnjcm): Read when navigating the master profile directory across all live mChen AI subscription guides.

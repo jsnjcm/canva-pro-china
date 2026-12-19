@@ -140,7 +140,7 @@ flowchart LR
 
 - [海外 AI 与会员订阅全系导航（mChen AI 军火库主页）](https://github.com/jsnjcm/jsnjcm)
 - [2026 国内 AI 会员购买全攻略（Gemini / ChatGPT / Claude / Cursor）](https://github.com/jsnjcm/gemini-chatgpt-claude-china)
-- [HeyGen Pro 1 个月会员账号购买攻略（¥214.50）](https://github.com/jsnjcm/heygen-pro-china)
+- [HeyGen Pro 1 个月会员账号购买攻略（¥201.00）](https://github.com/jsnjcm/heygen-pro-china)
 - [Muse AI 成品账号 10/300 亿额度购买指南（¥12.00）](https://github.com/jsnjcm/muse-ai-account)
 - [YouTube Premium 国内开通攻略：月费 CDK 自动发货（¥62.00）](https://github.com/jsnjcm/youtube-premium-china)
 - [ChatGPT Plus / Pro / Codex 国内充值攻略](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china)

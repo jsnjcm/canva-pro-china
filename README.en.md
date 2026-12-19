@@ -85,7 +85,7 @@ Explore verified sibling guides across the `jsnjcm/*` catalog (synced 2026-12-19
 
 - [mChen AI Master Directory & Live RMB Pricing Index (jsnjcm)](https://github.com/jsnjcm/jsnjcm)
 - [2026 China AI Subscriptions Master Guide (Gemini / ChatGPT / Claude / Cursor)](https://github.com/jsnjcm/gemini-chatgpt-claude-china)
-- [HeyGen Pro 1-Month Account Purchase Guide (¥214.50)](https://github.com/jsnjcm/heygen-pro-china)
+- [HeyGen Pro 1-Month Account Purchase Guide (¥201.00)](https://github.com/jsnjcm/heygen-pro-china)
 - [Muse AI Dedicated Account (10/300B Quota) Purchase Guide (¥12.00)](https://github.com/jsnjcm/muse-ai-account)
 - [YouTube Premium Monthly CDK Activation Guide (¥62.00)](https://github.com/jsnjcm/youtube-premium-china)
 - [ChatGPT Plus, Pro $200 & Codex Credits China Guide](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china)
