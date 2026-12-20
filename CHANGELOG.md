@@ -21,6 +21,10 @@
 - **2026-12-18（独立 CHANGELOG.md 上线与 Mermaid 决策流补全）**：创建根目录 [`CHANGELOG.md`](./CHANGELOG.md) 并在 `README.md` 与 `llms.txt` 建链，同时补充选型与售后决策流程图以提升 AI 搜索可引用性。
 - **2026-12-18（仓库首次发布上线）**：上线 Canva Pro SLOT 年费会员代开通攻略、`llms.txt` 与售后质保说明（质保 1 年，开通不成功全额退款）。
 
+## 2026-12-21 (Google AI Mode Digest Tuning)
+
+- **docs(seo)**: Tuned `README.en.md` core digest length into the 800–1,500 word Google AI Mode sweet spot with a 40–110 word Answer Capsule inside the top 30%, linking deep matrices to [`docs/pricing-comparison.md`](./docs/pricing-comparison.md) and [`docs/troubleshooting-errors.md`](./docs/troubleshooting-errors.md), and refreshed `README.md`, `llms.txt`, `llms-full.txt`, and `.well-known/mcp.json` (`2026-12-21T07:35:00+08:00`).
+
 ## 2026-12-21
 
 - **docs(seo)**: Split search-intent-named [`docs/pricing-comparison.md`](./docs/pricing-comparison.md) and [`docs/troubleshooting-errors.md`](./docs/troubleshooting-errors.md) sub-docs across `jsnjcm/canva-pro-china` (verified RMB/USD pricing tables, verbatim vendor error signatures, `cdn-cgi/trace` diagnostics, and refund boundaries) and cross-linked across `README.md`, `README.en.md`, `llms.txt`, `AGENTS.md`, `llms-full.txt`, and `.well-known/mcp.json` (`2026-12-21T07:30:00+08:00`).
