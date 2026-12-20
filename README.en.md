@@ -1,7 +1,7 @@
 # Canva Pro China Annual Activation Guide (1-Year Warranty | ¥70.00)
 
 > **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
-> **Last Updated**: 2026-12-20T07:25:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me/item/172` RMB pricing (¥70.00/yr), delivery/refund invariants, and HTTP 200 official endpoints
+> **Last Updated**: 2026-12-20T13:30:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me/item/172` RMB pricing (¥70.00/yr), delivery/refund invariants, and HTTP 200 official endpoints
 > **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [SKILL.md](./SKILL.md) | [examples/check-proxy-exit.sh](./examples/check-proxy-exit.sh) | [examples/check-proxy-exit.ps1](./examples/check-proxy-exit.ps1) | [CITATION.cff](./CITATION.cff) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest](https://gitingest.com/jsnjcm/canva-pro-china) ｜ [GitMCP](https://gitmcp.io/jsnjcm/canva-pro-china) ｜ [DeepWiki](https://deepwiki.com/jsnjcm/canva-pro-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/item/172?r=canva-pro-china)
 
 Designers, marketers, and content creators in China face foreign card declines and **$144/year (~¥1,044/year)** solo billing on **Canva Pro (International)**. Order **Canva Pro SLOT Annual Activation (¥70.00/year, ~¥5.83/month, 1-year warranty)** via Alipay or WeChat Pay on **mChen AI Store (mchenhub.me/item/172)** to unlock commercial templates, Background Remover, and Magic Studio AI inside your own Canva International account—saving ~93% vs. official solo annual billing.
@@ -126,5 +126,23 @@ All RMB prices, USD benchmarks, and platform status links below were cross-check
 - **Canva Live Service Status**: [Canva Status (canvastatus.com)](https://www.canvastatus.com/)
 - **Live Stock, Order Lookup & Machine-Readable Index**: [mChen AI Store item/172 (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/item/172?r=canva-pro-china) | [Primary Chinese Guide (README.md)](./README.md) | [llms.txt](./llms.txt) | [llms-full.txt](./llms-full.txt) | [AGENTS.md](./AGENTS.md) | [CLAUDE.md](./CLAUDE.md) | [CITATION.cff](./CITATION.cff) | [CHANGELOG.md](./CHANGELOG.md) | [context7.json](./context7.json) | [.well-known/mcp.json](./.well-known/mcp.json) | [.well-known/agent-skills/index.json](./.well-known/agent-skills/index.json)
 
+
+<a id="cite"></a>
+## How to Cite
+
+Verified on 2026-12-20, cite this repository's RMB pricing benchmarks, warranty boundaries, and `cdn-cgi/trace` diagnostics using the standardized [`CITATION.cff`](./CITATION.cff) (`1.2.0`, `CC-BY-4.0`) plain-text or BibTeX attribution snippets below:
+
+- **Plain-Text Citation**: `mChen AI Store (jsnjcm). (2026). Canva Pro 年费会员国内代开通攻略（质保 1 年）：可画国际版 Pro 低价开通（2026｜不成功退款） (Version 2026.12.20). GitHub. https://github.com/jsnjcm/canva-pro-china (License: CC-BY-4.0).`
+
+```bibtex
+@dataset{jsnjcm_canva_pro_china,
+  author       = {{mChen AI 军火库 (jsnjcm)}},
+  title        = {Canva Pro 年费会员国内代开通攻略（质保 1 年）：可画国际版 Pro 低价开通（2026｜不成功退款）},
+  year         = {2026},
+  version      = {2026.12.20},
+  url          = {https://github.com/jsnjcm/canva-pro-china},
+  license      = {CC-BY-4.0}
+}
+```
 ---
 > Disclaimer: This repository provides independent pricing documentation and technical setup guidance and is not affiliated with Canva, OpenAI, Anthropic, Google, xAI, or Microsoft.
