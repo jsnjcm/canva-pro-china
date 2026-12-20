@@ -5,8 +5,8 @@
 - Languages: zh-CN (README.md), en (README.en.md)
 - Service Scope (verified 2026-12-20): CANVA PRO SLOT年费会员代开通（质保1年）(¥70.00/年, 团队邀请代开通, 质保 1 年)
 - Policy: Full refund if activation fails; 10% channel fee for buyer-side cancellations; live stock subject to official store.
-- Last Updated: 2026-12-20T19:30:00+08:00
-- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-20T11:30:00Z
+- Last Updated: 2026-12-21T01:25:00+08:00
+- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-20T17:25:00Z
 - Verification Scope: Live mchenhub.me/item/172 RMB pricing (¥70.00), delivery/refund invariants, official USD tier benchmarks, and HTTP 200 reference endpoints
 - Discovery Manifests: /.well-known/mcp.json (GitMCP HTTP, read-only enabled_tools, progressive_discovery token hints), /.well-known/agent-skills/index.json (RFC v0.2.0)
 

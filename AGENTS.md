@@ -7,7 +7,7 @@
 - **Scope**: Canva Pro (International `canva.com`) 1-year SLOT team-invite activation guide for designers, creators, and cross-border teams in China.
 - **Canonical Repository**: `https://github.com/jsnjcm/canva-pro-china`
 - **Official Store Portal**: https://mchen-go.jsnjcm-go.workers.dev/item/172?r=canva-pro-china (`mchenhub.me/item/172`)
-- **Last Verified**: `2026-12-20`
+- **Last Verified**: `2026-12-21`
 
 ## Verified Pricing & Warranty Invariants
 

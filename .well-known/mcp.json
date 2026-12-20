@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
   "mcp_version": "1.0",
   "server_name": "io.gitmcp/jsnjcm/canva-pro-china",
-  "server_version": "2026.12.20",
+  "server_version": "2026.12.21",
   "description": "Bilingual (zh-CN / en) purchase and activation guide for Canva Pro SLOT Annual Membership (¥70.00/year team-invite activation, 1-year warranty, ~93% below $144/year solo USD billing) with 100% full refund on activation failure.",
   "url": "https://gitmcp.io/jsnjcm/canva-pro-china",
   "transport": "http",
@@ -36,14 +36,14 @@
       {
         "path": "llms.txt",
         "role": "curated-index",
-        "bytes": 5048,
-        "approx_tokens": 1683
+        "bytes": 5013,
+        "approx_tokens": 1671
       },
       {
         "path": "AGENTS.md",
         "role": "pricing-invariants",
-        "bytes": 3932,
-        "approx_tokens": 1311
+        "bytes": 3888,
+        "approx_tokens": 1296
       },
       {
         "path": "SKILL.md",
@@ -54,20 +54,20 @@
       {
         "path": "README.en.md",
         "role": "english-digest",
-        "bytes": 14462,
-        "approx_tokens": 4821
+        "bytes": 14188,
+        "approx_tokens": 4730
       },
       {
         "path": "README.md",
         "role": "primary-guide",
-        "bytes": 23315,
-        "approx_tokens": 7772
+        "bytes": 23049,
+        "approx_tokens": 7683
       },
       {
         "path": "llms-full.txt",
         "role": "full-context-bundle",
-        "bytes": 26968,
-        "approx_tokens": 8990
+        "bytes": 26655,
+        "approx_tokens": 8885
       }
     ]
   }
