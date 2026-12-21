@@ -4,7 +4,7 @@
 
 文档同步说明提交邮箱与进组核验流程、登录前 `cdn-cgi/trace` 海外静态节点自检，以及 1 年质保与售后退款边界。因平台或交付通道原因未能成功开通 **100% 原路全额退款**，买家个人原因错拍或主动退单扣除 **10%** 手续费。
 
-> **最后更新（Last Updated）**：2026-12-21（`2026-12-21T07:35:00+08:00`）｜ **核验范围（Verification Scope）**：已同步核验官网商城（mchenhub.me/item/172）实时 RMB 售价（¥70.00）、交付/退款边界与官方参考端点（HTTP 200）
+> **最后更新（Last Updated）**：2026-12-21（`2026-12-21T13:25:00+08:00`）｜ **核验范围（Verification Scope）**：已同步核验官网商城（mchenhub.me/item/172）实时 RMB 售价（¥70.00）、交付/退款边界与官方参考端点（HTTP 200）
 > **AI 索引与官网直达（Agent & Portal）**：[English](./README.en.md) ｜ [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest 上下文](https://gitingest.com/jsnjcm/canva-pro-china) ｜ [GitMCP](https://gitmcp.io/jsnjcm/canva-pro-china) ｜ [DeepWiki](https://deepwiki.com/jsnjcm/canva-pro-china) ｜ [mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=canva-pro-china)
 > **语言 / Language**：**简体中文（主文档）** ｜ [English Guide (README.en.md)](./README.en.md)
 
@@ -82,7 +82,7 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 
 - **1 年质保与失败全额退**：**Canva Pro SLOT 年费（¥70.00）** 质保期为 **1 年**；开通失败、充值异常或未发货 **100% 原路全额退回**。
 - **有责 / 无责退款规则**：店铺原因不扣费；买家自身原因（填错或误买商品后主动申请退款）扣除 **10%** 通道手续费。
-- **11 位以上订单查询凭证**：建议注册登录商城账号后再购买；游客下单请务必填写 **11 位以上联系方式（推荐手机号）**，防止订单被撞库扫单并便于站内 [订单查询](https://mchen-go.jsnjcm-go.workers.dev/?r=canva-pro-china) 核对进度。
+- **11 位以上订单查询凭证**：建议注册登录商城账号后再购买；游客下单请务必填写 **11 位以上联系方式（推荐手机号）**，防止订单被撞库扫单并便于站内 [mChen AI 军火库自助订单查询入口](https://mchen-go.jsnjcm-go.workers.dev/?r=canva-pro-china) 核对进度。
 - **交付方式与首登核验**：本商品为「拉你进团队」代开通模式，下单后按商品页说明提交用于接收团队邀请的 Canva 邮箱，加入团队后第一时间检查背景移除与 Pro 模板导出权限。
 
 <a id="howto-steps"></a>
