@@ -1,7 +1,7 @@
 # Canva Pro China Annual Activation Guide (1-Year Warranty | ¥70.00)
 
 > **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
-> **Last Updated**: 2026-12-22T07:30:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me/item/172` RMB pricing (¥70.00/yr), delivery/refund invariants, and HTTP 200 official endpoints
+> **Last Updated**: 2026-12-22T13:30:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me/item/172` RMB pricing (¥70.00/yr), delivery/refund invariants, and HTTP 200 official endpoints
 > **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [SKILL.md](./SKILL.md) | [examples/check-proxy-exit.sh](./examples/check-proxy-exit.sh) | [examples/check-proxy-exit.ps1](./examples/check-proxy-exit.ps1) | [docs/pricing-comparison.md](./docs/pricing-comparison.md) | [docs/troubleshooting-errors.md](./docs/troubleshooting-errors.md) | [CITATION.cff](./CITATION.cff) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest](https://gitingest.com/jsnjcm/canva-pro-china) ｜ [GitMCP](https://gitmcp.io/jsnjcm/canva-pro-china) ｜ [DeepWiki](https://deepwiki.com/jsnjcm/canva-pro-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/item/172?r=canva-pro-china)
 
 **`canva-pro-china`** is a verified pricing and activation guide by **mChen AI Store (mchenhub.me)** for **Canva Pro International (`canva.com`)**, mapping directly to SKU `item/172` (**Canva Pro SLOT Annual Activation at ¥70.00/year**, ~¥5.83/month, 1-year warranty) via Alipay or WeChat Pay—saving ~93% over **$144/year (~¥1,044/year)** solo billing.
