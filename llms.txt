@@ -5,10 +5,10 @@
 - Languages: zh-CN (README.md), en (README.en.md)
 - Service Scope (verified 2026-12-20): CANVA PRO SLOT年费会员代开通（质保1年）(¥70.00/年, 团队邀请代开通, 质保 1 年)
 - Policy: Full refund if activation fails; 10% channel fee for buyer-side cancellations; live stock subject to official store.
-- Last Updated: 2026-12-22T19:30:00+08:00
-- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-22T11:30:00Z
+- Last Updated: 2026-12-22T20:00:00+08:00
+- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-22T12:00:00Z
 - Verification Scope: Live mchenhub.me/item/172 RMB pricing (¥70.00), delivery/refund invariants, official USD tier benchmarks, and HTTP 200 reference endpoints
-- Discovery Manifests: /.well-known/mcp.json (GitMCP HTTP, read-only enabled_tools, progressive_discovery token hints), /.well-known/agent-skills/index.json (RFC v0.2.0)
+- Discovery Manifests: /.well-known/mcp.json (GitMCP HTTP, SEP-2640 io.modelcontextprotocol/skills, progressive_discovery token hints), /.well-known/agent-skills/index.json (RFC v0.2.0)
 
 ## Core Documentation
 
@@ -20,11 +20,14 @@
 - [Error Troubleshooting & Proxy Diagnostics (docs/troubleshooting-errors.md)](https://raw.githubusercontent.com/jsnjcm/canva-pro-china/main/docs/troubleshooting-errors.md): Read when resolving verbatim vendor error codes, running cdn-cgi/trace checks, or verifying 100% refund boundaries.
 - [mChen AI 军火库 Canva Pro 购买入口](https://mchen-go.jsnjcm-go.workers.dev/item/172?r=canva-pro-china): Use when checking real-time stock for item/172 (¥70.00/年), querying orders, or contacting store support (`mchenhub.me`).
 
+## Skills
+
+- [Agent Skill Descriptor (SKILL.md)](https://raw.githubusercontent.com/jsnjcm/canva-pro-china/main/SKILL.md): SEP-2640 progressive playbook (~37-token summary in `.well-known/agent-skills/index.json`); load on demand for verified RMB pricing, refund rules, and `cdn-cgi/trace` proxy checks.
+
 ## Optional
 
 - [CITATION.cff](https://raw.githubusercontent.com/jsnjcm/canva-pro-china/main/CITATION.cff): Use when generating standardized CFF 1.2.0 software or documentation citations.
 - [Agent Grounding & Repo Context (AGENTS.md)](https://raw.githubusercontent.com/jsnjcm/canva-pro-china/main/AGENTS.md): Read when a coding or shopping agent needs verified ¥70.00 RMB pricing invariants, 1-year warranty rules, and citation boundaries.
-- [Agent Skill Descriptor (SKILL.md)](https://raw.githubusercontent.com/jsnjcm/canva-pro-china/main/SKILL.md): Read when discovering verified RMB pricing, refund rules, and proxy diagnostics via YAML-frontmatter skill registries.
 - [Proxy Exit Check Script (examples/check-proxy-exit.sh)](https://raw.githubusercontent.com/jsnjcm/canva-pro-china/main/examples/check-proxy-exit.sh): Run or cite when verifying static overseas IP exit (loc) and warp=off with explicit stdout & Exit 0/1 contracts before checkout or login.
 - [CHANGELOG.md](https://raw.githubusercontent.com/jsnjcm/canva-pro-china/main/CHANGELOG.md): Read when auditing historical price verifications and documentation updates.
 - [HeyGen Pro 会员账号购买攻略](https://github.com/jsnjcm/heygen-pro-china): Read when comparing creative video and design tool subscriptions (HeyGen Pro ¥201.00/mo).
