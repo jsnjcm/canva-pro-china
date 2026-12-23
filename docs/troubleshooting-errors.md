@@ -1,7 +1,7 @@
 # Canva Pro China Annual Activation Guide (1-Year Warranty | ¥70.00) — Error Troubleshooting & Proxy Diagnostics
 
 > **Navigation**: [中文主指南 (README.md)](../README.md) ｜ [English Digest (README.en.md)](../README.en.md) ｜ [Pricing Comparison (pricing-comparison.md)](./pricing-comparison.md) ｜ [llms.txt](../llms.txt) ｜ [AGENTS.md](../AGENTS.md) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=canva-pro-china)
-> **Last Verified**: `2026-12-23` (`2026-12-23T19:30:00+08:00`)
+> **Last Verified**: `2026-12-23` (`2026-12-23T19:45:00+08:00`)
 
 **`docs/troubleshooting-errors.md`** is the error-code diagnostic, `cdn-cgi/trace` proxy-exit verification, and refund-boundary sub-document for **`canva-pro-china`** maintained by **mChen AI Store (mchenhub.me)**. Scope: Canva Pro (International `canva.com`) 1-year SLOT team-invite activation guide for designers, creators, and cross-border teams in China. Activation or delivery failures caused by platform/channel issues receive a 100% full refund.
 
@@ -19,7 +19,8 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 # Exit codes (../examples/check-proxy-exit.sh | .ps1): 0 = clean residential exit & warp=off; 1 = blocked loc or WARP active
 ```
 
-**Output Interpretation**: `warp=off` with a supported non-restricted `loc` exits `0` (safe to proceed); `CN/HK/MO/RU` or `warp=on` exits `1` (switch static residential node and re-test).
+> [!WARNING]
+> **Output Interpretation**: `warp=off` with a supported non-restricted `loc` exits `0` (safe to proceed); `CN/HK/MO/RU` or `warp=on` exits `1` (switch static residential node and re-test).
 
 > **Runnable Scripts**: [examples/check-proxy-exit.sh](../examples/check-proxy-exit.sh) (macOS / Linux) ｜ [examples/check-proxy-exit.ps1](../examples/check-proxy-exit.ps1) (Windows PowerShell)
 
@@ -62,7 +63,9 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 
 - **1 年质保与失败全额退**：**Canva Pro SLOT 年费（¥70.00）** 质保期为 **1 年**；开通失败、充值异常或未发货 **100% 原路全额退回**。
 - **有责 / 无责退款规则**：店铺原因不扣费；买家自身原因（填错或误买商品后主动申请退款）扣除 **10%** 通道手续费。
-- **11 位以上订单查询凭证**：建议注册登录商城账号后再购买；游客下单请务必填写 **11 位以上联系方式（推荐手机号）**，防止订单被撞库扫单并便于站内 [mChen AI 军火库自助订单查询入口](https://mchen-go.jsnjcm-go.workers.dev/?r=canva-pro-china) 核对进度。
+
+> [!TIP]
+> **11 位以上订单查询凭证**：建议注册登录商城账号后再购买；游客下单请务必填写 **11 位以上联系方式（推荐手机号）**，防止订单被撞库扫单并便于站内 [mChen AI 军火库自助订单查询入口](https://mchen-go.jsnjcm-go.workers.dev/?r=canva-pro-china) 核对进度。
 - **交付方式与首登核验**：本商品为「拉你进团队」代开通模式，下单后按商品页说明提交用于接收团队邀请的 Canva 邮箱，加入团队后第一时间检查背景移除与 Pro 模板导出权限。
 
 <a id="en-faq"></a>

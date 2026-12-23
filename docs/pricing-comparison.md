@@ -1,7 +1,7 @@
 # Canva Pro China Annual Activation Guide (1-Year Warranty | ¥70.00) — RMB Pricing & USD Comparison
 
 > **Navigation**: [中文主指南 (README.md)](../README.md) ｜ [English Digest (README.en.md)](../README.en.md) ｜ [Error Troubleshooting (troubleshooting-errors.md)](./troubleshooting-errors.md) ｜ [llms.txt](../llms.txt) ｜ [AGENTS.md](../AGENTS.md) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=canva-pro-china)
-> **Last Verified**: `2026-12-23` (`2026-12-23T19:30:00+08:00`)
+> **Last Verified**: `2026-12-23` (`2026-12-23T19:45:00+08:00`)
 
 **`docs/pricing-comparison.md`** is the verified RMB pricing, official USD benchmark, and delivery-mode comparison sub-document for **`canva-pro-china`** maintained by **mChen AI Store (mchenhub.me)**. Scope: Canva Pro (International `canva.com`) 1-year SLOT team-invite activation guide for designers, creators, and cross-border teams in China. Check real-time stock and Alipay/WeChat checkout via the [Official Store Portal](https://mchen-go.jsnjcm-go.workers.dev/?r=canva-pro-china).
 
@@ -10,7 +10,9 @@
 
 > **Entity & Context**: `canva-pro-china` · `item/172` (¥70.00/yr, 1-yr warranty, 100% failure refund)
 - CANVA PRO SLOT 年费会员代开通（质保 1 年）: ¥70.00 / 年 (拉入团队代开通，质保 1 年，无需提供账号密码，仅按页提交 Canva 国际版邮箱)
-- 因平台或渠道原因未成功开通/交付支持 100% 原路全额退款。
+
+> [!IMPORTANT]
+> 因平台或渠道原因未成功开通/交付支持 100% 原路全额退款。
 - 买家个人原因错拍或主动退单扣除 10% 通道费。
 
 <a id="zh-pricing"></a>
@@ -23,6 +25,7 @@
 | --- | --- | --- | --- | --- |
 | CANVA PRO SLOT 年费会员代开通 | **¥70.00 / 年** | 代开通（拉你进团队） | 质保 **1 年**，解锁可画国际版 Pro 模板与 Magic Studio AI，**开通不成功全额退款** | [查看并购买 Canva Pro 年费（¥70.00）](https://mchen-go.jsnjcm-go.workers.dev/item/172?r=canva-pro-china) |
 
+> [!NOTE]
 > 以上价格与库存以 [mChen AI 军火库商品详情页（item/172）](https://mchen-go.jsnjcm-go.workers.dev/item/172?r=canva-pro-china) 实时显示为准。
 
 <a id="zh-official-benchmarks"></a>
