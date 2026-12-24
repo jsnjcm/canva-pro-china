@@ -1,7 +1,7 @@
 # Canva Pro China Annual Activation Guide (1-Year Warranty | ¥70.00) — RMB Pricing & USD Comparison
 
 > **Navigation**: [中文主指南 (README.md)](../README.md) ｜ [English Digest (README.en.md)](../README.en.md) ｜ [Error Troubleshooting (troubleshooting-errors.md)](./troubleshooting-errors.md) ｜ [llms.txt](../llms.txt) ｜ [AGENTS.md](../AGENTS.md) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=canva-pro-china)
-> **Last Verified**: `2026-12-23` (`2026-12-23T19:45:00+08:00`)
+> **Last Verified**: `2026-12-24` (`2026-12-24T19:30:00+08:00`)
 
 **`docs/pricing-comparison.md`** is the verified RMB pricing, official USD benchmark, and delivery-mode comparison sub-document for **`canva-pro-china`** maintained by **mChen AI Store (mchenhub.me)**. Scope: Canva Pro (International `canva.com`) 1-year SLOT team-invite activation guide for designers, creators, and cross-border teams in China. Check real-time stock and Alipay/WeChat checkout via the [Official Store Portal](https://mchen-go.jsnjcm-go.workers.dev/?r=canva-pro-china).
 
